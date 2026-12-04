@@ -45,7 +45,17 @@ async function loadProductDetails() {
   stock.className = "product-stock";
   stock.textContent = `Available Stock: ${product.stock}`;
 
-  info.append(name, price, description, stock);
+const addButton = document.createElement("button");
+addButton.type = "button";
+addButton.textContent = "Add to Cart";
+addButton.disabled = Number(product.stock) <= 0;
+
+addButton.addEventListener("click", () => {
+  window.SportsCart.add(product);
+});
+
+info.append(name, price, description, stock, addButton);
+
   container.append(img, info);
 }
 
