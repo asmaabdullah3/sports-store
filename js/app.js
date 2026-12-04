@@ -65,7 +65,22 @@ function renderProducts(products, container) {
     link.href = `product-detail.html?id=${encodeURIComponent(product.product_id)}`;
     link.textContent = "View Details";
 
-    card.append(name, price, stock, description, link);
+  
+const addButton = document.createElement("button");
+addButton.type = "button";
+addButton.textContent = "Add to Cart";
+addButton.disabled = Number(product.stock) <= 0;
+
+addButton.addEventListener("click", () => {
+  if (!window.SportsCart) {
+    alert("Shopping cart is not available.");
+    return;
+  }
+  window.SportsCart.add(product);
+});
+
+card.append(name, price, stock, description, link, addButton);
+
     container.appendChild(card);
   });
 }
