@@ -40,11 +40,11 @@ The system uses Supabase to store product, customer, and order information.
 
 The project uses five main database tables:
 
-1. category – Stores product categories.
-2. product – Stores sports equipment information.
-3. customers – Stores customer information.
-4. orders – Stores customer orders.
-5. order_items – Stores the products included in each order.
+1. category : Stores product categories.
+2. product : Stores sports equipment information.
+3. customers : Stores customer information.
+4. orders : Stores customer orders.
+5. order_items : Stores the products included in each order.
 
 ## Analytics Dashboard
 
