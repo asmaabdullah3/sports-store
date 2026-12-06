@@ -71,7 +71,7 @@ Google Sheets is used to organize and visualize the analytics data retrieved fro
 
 **GitHub Repository:** https://github.com/asmaabdullah3/sports-store
 
-**Live Website:** [Insert GitHub Pages URL]
+**Live Website:** https://asmaabdullah3.github.io/sports-store/
 
 ## Group Members
  
